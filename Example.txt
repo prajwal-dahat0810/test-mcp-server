@@ -1,0 +1,4 @@
+Line 1: This is a test file.
+Line 2: TODO - add search tests.
+Line 3: Another TODO example.
+Line 4: No keyword here.

@@ -1,0 +1,22 @@
+{
+  "name": "mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server that searches keywords in files",
+  "license": "ISC",
+  "type": "module",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node build/index.js",
+    "dev": "tsx index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "typescript": "^5.9.3",
+    "tsx": "^4.20.6"
+  }
+}
